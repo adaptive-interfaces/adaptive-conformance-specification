@@ -139,7 +139,6 @@ before continuing.
 
 ## See also
 
-- [CHANGELOG.md](./CHANGELOG.md)
 - [CITATION.cff](./CITATION.cff)
 
 ## License
