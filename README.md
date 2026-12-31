@@ -1,5 +1,7 @@
 # adaptive-conformance-specification
 
+Archived December 2026. No longer maintained.
+
 [![CI Status](https://github.com/adaptive-interfaces/adaptive-conformance-specification/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/adaptive-interfaces/adaptive-conformance-specification/actions/workflows/ci.yml)
 [![MIT](https://img.shields.io/badge/license-see%20LICENSE-yellow.svg)](./LICENSE)
 [![Check Links](https://github.com/adaptive-interfaces/adaptive-conformance-specification/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/adaptive-interfaces/adaptive-conformance-specification/actions/workflows/links.yml)
